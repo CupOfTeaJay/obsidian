@@ -1,0 +1,1 @@
+A qubit is a quantum two-level system, which unlike classical systems, can be in superposition states.
